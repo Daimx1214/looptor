@@ -219,6 +219,12 @@ looptor/
 - **Daim Ali** (Lead) — [@Daimx1214](https://github.com/Daimx1214)
 - **Hassan Raza** — [@hassanra12144](https://github.com/hassanra12144)
 
+## Author
+
+**Daim Ali** — Full Stack Developer
+
+[Portfolio](https://daim-portfolio-wine.vercel.app) · [LinkedIn](https://www.linkedin.com/in/daimx1214) · [Fiverr](https://www.fiverr.com/daimx1214) · [Email](mailto:daimx1214@gmail.com)
+
 ## License
 
 MIT — see [LICENSE](LICENSE). The base model, Qwen3-1.7B, is by the Qwen
